@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For Sahana ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<audio id="bgMusic" loop>
+    <source src="music/mus.mpeg" type="audio/mpeg">
+</audio>
+
+<!-- PASSWORD SCREEN -->
+<div id="passwordScreen">
+    <div class="password-box">
+        <div class="lock-icon">🔒</div>
+        <h2>This is Special for Someone Special To Abhi💖</h2>
+        <p>Enter the password to unlock this magical experience</p>
+        <input type="password" id="passwordInput" placeholder="Enter password..." autocomplete="off">
+        <button id="unlockBtn">Unlock 💕</button>
+        <p id="passwordError"></p>
+    </div>
+</div>
+
+<div id="mainContent" style="display:none;">
+
+    <!-- LEFT DECORATIONS -->
+    <div class="decoration-left">
+        <div class="deco-item" style="top:10%;">💝</div>
+        <div class="deco-item" style="top:25%;">🎀</div>
+        <div class="deco-item" style="top:40%;">💖</div>
+        <div class="deco-item" style="top:55%;">👼</div>
+        <div class="deco-item" style="top:70%;">💕</div>
+        <div class="deco-item" style="top:85%;">🌸</div>
+    </div>
+
+    <!-- RIGHT DECORATIONS -->
+    <div class="decoration-right">
+        <div class="deco-item" style="top:15%;">🎁</div>
+        <div class="deco-item" style="top:30%;">💗</div>
+        <div class="deco-item" style="top:45%;">🦋</div>
+        <div class="deco-item" style="top:60%;">💐</div>
+        <div class="deco-item" style="top:75%;">✨</div>
+        <div class="deco-item" style="top:90%;">💘</div>
+    </div>
+
+    <section class="hero">
+        <h1 id="mainTitle"></h1>
+        <div class="typewriter" id="text"></div>
+        <button class="btn" id="heartBtn">Open My Heart 💖</button>
+    </section>
+
+    <section class="gallery">
+        <h2 class="gallery-heading">
+            My All Time Fav Gallery Images 😍✨
+            <br>
+            <span class="cute-reaction">These moments are pure magic! 💕🥰</span>
+        </h2>
+        <div class="gallery-grid">
+            <div class="frame" data-frame="1">
+                <img src="images/1.jpg" alt="Memory 1">
+            </div>
+            <div class="frame" data-frame="2">
+                <img src="images/2.jpeg" alt="Memory 2">
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<!-- PROPOSAL MODAL -->
+<div class="popup" id="popup">
+    <div class="popup-content">
+        <span class="close" id="closeBtn">✖</span>
+        <h2 id="proposalText"></h2>
+
+        <div class="buttons">
+            <button class="yes" id="yesBtn">Yes 💍</button>
+            <button class="no" id="noBtn">No</button>
+        </div>
+
+        <p class="response" id="response"></p>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
